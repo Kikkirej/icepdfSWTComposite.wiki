@@ -14,3 +14,5 @@ Ein beispielhafter Code könnte dann so aussehen:<br>
 `pDFViewerProps.showZoom(false);`<br>
 `PDFViewer pdfViewer = new PDFViewer(parent, SWT.NONE, pDFViewerProps);`<br>
 `pdfViewer.openDocument(url);`<br>
+
+Um den Viewer direkt anzusteuern (z.B. um ihn in eine bestehende GUI einzubinden) kann man sich aus dem PDFViewer einen PDFController holen. Dieser PDFController steuert dann als Dritt API den SwingController sowie dessen Dokument des IcePDF Projekts an.
