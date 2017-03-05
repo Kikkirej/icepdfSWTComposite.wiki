@@ -8,9 +8,9 @@ Weitere Optionen können dem [Developer Guide](http://www.icesoft.org/wiki/displ
 Nachdem der Viewer erzeugt wurde kann dann das Dokument übergeben werden. Dies kann entweder im Format einer URL geschehen, aber auch als ByteArray. Bei der Verwendung der Übergabe per ByteArray muss zudem noch eine Quellenangabe wie die URL woher es kommt angegeben werden. Dies wird vom Framework benötigt.
 
 Ein beispielhafter Code könnte dann so aussehen:
-		'PDFViewerProperties pDFViewerProps = new PDFViewerProperties();
+		'PDFViewerProperties pDFViewerProps = new PDFViewerProperties();'
 		pDFViewerProps.showUtilityPane(false);
 		pDFViewerProps.showUtility(false);
 		pDFViewerProps.showZoom(false);
 		PDFViewer pdfViewer = new PDFViewer(parent, SWT.NONE, pDFViewerProps);
-		pdfViewer.openDocument(url);'
+		pdfViewer.openDocument(url);
